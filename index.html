@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff1f6">
+  <title>Цветочек для тебя</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main class="page">
+    <div class="eyebrow">МАЛЕНЬКОЕ ПОСЛАНИЕ ДЛЯ ТЕБЯ</div>
+    <h1>Цветочек любви</h1>
+    <p class="intro" id="intro">Некоторые чувства невозможно уместить в обычные слова…</p>
+
+    <section class="flower-wrap" aria-label="Анимированный цветок из слов">
+      <canvas id="flower" aria-label="Цветок, составленный из слов «я тебя люблю»"></canvas>
+      <div class="glow"></div>
+    </section>
+
+    <p class="message" id="message">Каждый лепесток — маленькое «я тебя люблю».</p>
+    <button id="bloomButton" type="button">Раскрыть цветочек 🌸</button>
+    <button id="againButton" class="secondary" type="button" hidden>Посмотреть ещё раз</button>
+    <div class="signature">с любовью <span>♥</span></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
